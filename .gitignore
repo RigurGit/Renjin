@@ -1,0 +1,24 @@
+# .NET / C# build outputs
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.userprefs
+
+# JetBrains Rider / IntelliJ
+.idea/
+
+# ActionScript / Flash client build output
+bin-debug/
+bin-release/
+
+# Excluded top-level folders
+/docs/
+
+# OS junk
+Thumbs.db
+.DS_Store
